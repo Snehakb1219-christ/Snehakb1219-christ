@@ -1,4 +1,4 @@
-# 👩‍💻 Hey there, I'm Seha KB!
+# 👩‍💻 Hey there, I'm Sneha KB!
 
 ✨ *Coding the future, one line at a time* ✨
 
